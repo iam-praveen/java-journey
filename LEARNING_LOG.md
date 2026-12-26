@@ -15,3 +15,7 @@
 - Called `git status` output an "error" when it was just "untracked files".
 - Thought `.gitkeep` was built into Git.
 - `git branch feature-x` creates a branch but doesn't switch to it (`git switch` does).
+
+## S1: MoneyTrail statement parser (2026-12-13)
+
+Records + compact constructors; primitives can't be null; Java builds objects with `new`, args by position; read a stack trace: first line = what, first own "at" = where.
