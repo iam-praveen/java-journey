@@ -19,3 +19,7 @@
 ## S1: MoneyTrail statement parser (2026-12-13)
 
 Records + compact constructors; primitives can't be null; Java builds objects with `new`, args by position; read a stack trace: first line = what, first own "at" = where.
+
+## S2: First API (2026-12-26)
+
+GET /api/transactions with Spring Boot; @RestController = @Controller + @ResponseBody; controllers must sit in or below the main class's package; 404 = no handler, 500 = my code threw.
