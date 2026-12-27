@@ -23,3 +23,7 @@ Records + compact constructors; primitives can't be null; Java builds objects wi
 ## S2: First API (2026-12-26)
 
 GET /api/transactions with Spring Boot; @RestController = @Controller + @ResponseBody; controllers must sit in or below the main class's package; 404 = no handler, 500 = my code threw.
+
+## S3: Category totals (2026-12-27)
+
+GET /api/summary/categories over 500 CSV rows; Files.readAllLines + Path, IOException is checked; totals in a HashMap with getOrDefault + put; hashCode picks the bucket, equals finds the match; a key changed after adding gets lost, so use immutable keys (String, enum, record).
