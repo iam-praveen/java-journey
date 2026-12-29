@@ -27,3 +27,7 @@ GET /api/transactions with Spring Boot; @RestController = @Controller + @Respons
 ## S3: Category totals (2026-12-27)
 
 GET /api/summary/categories over 500 CSV rows; Files.readAllLines + Path, IOException is checked; totals in a HashMap with getOrDefault + put; hashCode picks the bucket, equals finds the match; a key changed after adding gets lost, so use immutable keys (String, enum, record).
+
+## DSA: Contains Duplicate, Two Sum (2026-12-29)
+
+Hashing swaps memory for speed: O(n²) loops become one O(n) pass. HashSet answers "have I seen this?" (add returns false for a repeat); HashMap also answers "where?". In Two Sum, look up target - current first, then store, or a number can match itself.
