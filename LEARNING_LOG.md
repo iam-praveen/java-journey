@@ -31,3 +31,7 @@ GET /api/summary/categories over 500 CSV rows; Files.readAllLines + Path, IOExce
 ## DSA: Contains Duplicate, Two Sum (2026-12-29)
 
 Hashing swaps memory for speed: O(n²) loops become one O(n) pass. HashSet answers "have I seen this?" (add returns false for a repeat); HashMap also answers "where?". In Two Sum, look up target - current first, then store, or a number can match itself.
+
+## S4: Monthly report and top 10 (2027-01-01)
+
+GET /api/expenses/top and GET /api/summary/monthly; intermediate steps (filter, sorted, limit) are lazy, a terminal step (toList, count, collect) runs the stream, once only; groupingBy + summingDouble for totals per YearMonth; HashMap has no promised order, TreeMap sorts by key.
