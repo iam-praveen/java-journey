@@ -35,3 +35,7 @@ Hashing swaps memory for speed: O(n²) loops become one O(n) pass. HashSet answe
 ## S4: Monthly report and top 10 (2027-01-01)
 
 GET /api/expenses/top and GET /api/summary/monthly; intermediate steps (filter, sorted, limit) are lazy, a terminal step (toList, count, collect) runs the stream, once only; groupingBy + summingDouble for totals per YearMonth; HashMap has no promised order, TreeMap sorts by key.
+
+## S5: Exact money and auto categories (2027-01-01)
+
+double can't store 0.1 exactly, so money uses BigDecimal built from a String; add returns a new object, compare with compareTo or signum, and divide needs a scale and a RoundingMode; an enum can carry fields and methods, so Category.fromDescription holds the keyword rules; match whole words, because CHOLA contains OLA.
