@@ -39,3 +39,7 @@ GET /api/expenses/top and GET /api/summary/monthly; intermediate steps (filter, 
 ## S5: Exact money and auto categories (2027-01-01)
 
 double can't store 0.1 exactly, so money uses BigDecimal built from a String; add returns a new object, compare with compareTo or signum, and divide needs a scale and a RoundingMode; an enum can carry fields and methods, so Category.fromDescription holds the keyword rules; match whole words, because CHOLA contains OLA.
+
+## S6: Import report (2027-01-02)
+
+GET /api/import/report shows imported and rejected lines; a sealed interface (Parsed / Rejected) lists every possible outcome, so a pattern-matching switch needs no default; catch matches the exception type, specific first and general last; expected failures are return values, exceptions are for when work can't continue; Optional is for "maybe no result", with orElse as the fallback.
